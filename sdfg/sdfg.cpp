@@ -56,8 +56,8 @@ int main() {
     // Загрузить шейдеры
     Shader shader("vertex.glsl", "fragment.glsl");
 
-    // Загрузить модель (укажите путь к вашему .obj файлу из Blender)
-    Model ourModel("model.obj");  // <--- ИЗМЕНИТЕ НА СВОЙ ПУТЬ
+    
+    Model ourModel("model.obj");  
     std::cout << "Loaded meshes: " << ourModel.meshes.size() << std::endl;
     if (ourModel.meshes.empty()) {
         std::cerr << "ERROR: Model not loaded!" << std::endl;

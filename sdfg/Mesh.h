@@ -6,7 +6,7 @@
 #include <GL/glew.h>
 #include <vector>
 #include <string>
-#include "Shader.h"   // наш класс шейдеров
+#include "Shader.h"   
 
 using namespace std;
 
